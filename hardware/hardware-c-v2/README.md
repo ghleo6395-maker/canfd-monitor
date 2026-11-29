@@ -34,7 +34,7 @@
 | `fab/Hardware-C_v2.1_6L_gerber.zip` | Gerber + 钻孔（6 层） |
 | `fab/Hardware-C_v2.1_6L_bom.csv` | BOM，带立创编号（UTF-16，制表符分隔） |
 | `fab/Hardware-C_v2.1_6L_cpl.csv` | 贴片坐标（UTF-16），全部在底面 |
-| `renders/` | 整板走线图（v2.1）和 3D 预览截图（还是 v2 的，挪过的件在图上是旧位置） |
+| `renders/` | 整板走线图和 3D 预览（v2.1，嘉立创EDA 3D 导出） |
 | `report/delivery-report.html` | 交付说明：v2.1 改动对照、叠层、SDRAM 长度与时序偏差、复核项 |
 
 ## 叠层
