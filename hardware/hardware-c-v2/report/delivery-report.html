@@ -49,7 +49,7 @@ ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; max-width: 70ch; }
 </header>
 
 <div class="status">
-  <div class="chip good"><b>DRC 通过</b><span>嘉立创EDA 检查 · 2026-11-28 09:12</span></div>
+  <div class="chip good"><b>DRC 通过</b><span>嘉立创EDA 检查 · 2026-11-28 20:10</span></div>
   <div class="chip"><b>6198 段 / 1289 孔</b><span>走线段数 / 过孔数</span></div>
   <div class="chip"><b>497</b><span>GND 过孔（含缝合孔）</span></div>
   <div class="chip"><b>0 / 0</b><span>间距错误 / 未连通</span></div>
@@ -122,7 +122,7 @@ ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; max-width: 70ch; }
     <li>改为 6 层板，L2/L5 整层 GND、L4 整层 +3V3，信号在 L1/L3/L6，每层信号都紧贴参考平面。</li>
     <li>USB-C 两排触点在 J101 焊盘处直接并接；U107 电源切换芯片下排小信号改为向下错位出线，让输入电源 EXT_PROTECTED 从左下打孔接到 C714。</li>
     <li>SDRAM 地址线 A3/A4/A5 的出线过孔在 MCU 右侧重新排成一列；BA1/SDNCAS/NBL0/NBL1 在芯片内侧打孔。</li>
-    <li>清理了重复线段、零长度线段、悬空线头和孤立过孔；斜线统一为 45°；电源线按空间加宽；板边和空位加 GND 缝合过孔；焊盘和过孔加泪滴（v2.1 重新导入后暂未加，见下）。</li>
+    <li>清理了重复线段、零长度线段、悬空线头和孤立过孔；斜线统一为 45°；电源线按空间加宽；板边和空位加 GND 缝合过孔；焊盘和过孔加泪滴。</li>
     <li>过孔不压贴片焊盘：按真实焊盘形状复查，原来 11 个孔环压在焊盘上（U806、U807、U201、C729、C730、C807），已全部挪开并补好连线；离焊盘不足 3 mil 的过孔从 81 个降到 6 个，这 6 个孔环都在焊盘外、孔被阻焊盖住。唯一留在焊盘里的是 U201 底部散热焊盘的散热过孔，属于常规做法。</li>
   </ul>
 </section>
@@ -139,7 +139,7 @@ ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; max-width: 70ch; }
     <li>扩展库料 68 种（含约 20 种精密分压电阻），下单时在嘉立创核对库存；需要的话可以换基础库阻值，但要重算输出电压。</li>
     <li>J503 的 RGB 线较长，最长的 RGB_R1 140 mm、14 个过孔（为了让 R4 能连通，它被挤到绕远）。只在贴 J503、接 RGB 屏时才有影响，像素时钟 25–30 MHz 下仍可用。</li>
     <li>有 7 个过孔离贴片焊盘不足 3 mil（孔环在焊盘外、孔被阻焊盖住），1 个是 U201 散热焊盘里的散热孔。</li>
-    <li>这一版没有泪滴：重新导入走线时旧泪滴随旧线一起删掉了，而加泪滴只能在界面里点，当时电脑屏幕锁着。泪滴不是下单必需的；要加的话在嘉立创EDA 里点 工具 → 泪滴 → 新增，再按 Shift+B 重新铺铜，然后重新导出 Gerber。</li>
+    <li>泪滴已在嘉立创EDA 里重新加上（2950 处）并重新铺铜；若之后改线，需要重新加泪滴并重新铺铜（Shift+B）。</li>
     <li>3D 预览图还是 v2 的，这次挪过的件（TVS、C807、D805、L701 等）在图上是旧位置。</li>
   </ul>
 </section>
