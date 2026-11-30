@@ -54,6 +54,7 @@
 | `renders/routing-overview.jpg` | 整板走线图（v3） |
 | `renders/3d-*.jpg` | 3D 预览（v3，嘉立创EDA 导出）：背面斜视、背面俯视、正面斜视、正面俯视 |
 | `report/delivery-report.html` | 交付说明：v2.1 → v3 对比、精简与布局说明、引脚改动、叠层、复核项 |
+| `report/scheme-comparison.html` | 方案选型：v2.1（带 SDRAM/RGB 接口）和 v3 的区别、取舍、怎么选、各自文件在哪。v2.1 的完整文件在提交 ae2d280 |
 
 ## 叠层
 
